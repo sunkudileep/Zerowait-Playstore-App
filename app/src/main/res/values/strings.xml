@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">ZeroWait</string>
+    <string name="shortcut_reorder">Quick Reorder</string>
+    <string name="shortcut_long_reorder">Quick Reorder Favorite Meal</string>
+    <string name="shortcut_scan_qr">Scan Table QR</string>
+    <string name="shortcut_long_scan_qr">Scan Dining Table QR Code</string>
+    <string name="shortcut_wallet">Wallet Balance</string>
+    <string name="shortcut_long_wallet">View ZeroWait Cash &amp; Wallet</string>
+    <string name="shortcut_track">Track Order</string>
+    <string name="shortcut_long_track">Track Active Food Delivery</string>
+    <string name="widget_name">ZeroWait Order &amp; Wallet</string>
+</resources>

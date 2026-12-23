@@ -1,0 +1,6 @@
+{
+  "name": "ZeroWait",
+  "description": "Fastest food delivery, zero waiting.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
